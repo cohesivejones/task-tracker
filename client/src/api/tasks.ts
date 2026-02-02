@@ -1,6 +1,7 @@
 import type { Task, CreateTaskDto, UpdateTaskDto, ReorderTasksDto } from '../../../shared/schemas';
 
-const API_URL = 'http://localhost:3001/api/tasks';
+// Use relative URL so it works in both dev and production
+const API_URL = '/api/tasks';
 
 export const tasksApi = {
   async getAll(): Promise<Task[]> {
